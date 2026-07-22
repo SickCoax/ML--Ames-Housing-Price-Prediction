@@ -45,6 +45,4 @@ for col in zero_cols :
 
 df = df.dropna(subset = ["Electrical" , "BsmtFin SF 1" , "BsmtFin SF 2" , "Bsmt Unf SF" , "Total Bsmt SF"])
 
-df["Lot Frontage"] = df["Lot Frontage"].fillna(df["Lot Frontage"].median())
-
-print(df.duplicated().sum())
+df["Lot Frontage"] = df["Lot Frontage"].fillna(df["Lot Frontage"].median()) 
